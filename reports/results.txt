@@ -1,0 +1,5 @@
+PASS 17 beats=3022 bursts=256 cycles=3284 decerr=77 dual_w=123 stalls=5847 ties=40
+PASS 2027 beats=3164 bursts=256 cycles=3365 decerr=88 dual_w=132 stalls=5887 ties=32
+PASS 65537 beats=3059 bursts=256 cycles=3442 decerr=73 dual_w=117 stalls=6094 ties=42
+Yosys generic cells including scope metadata = 1351
+PASS bounded safety checks on write and read planes
